@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO -->
+    <title>The Queenswoodz Bukit Jalil | Luxury Condominium by EXSIM</title>
+    <meta name="title" content="The Queenswoodz Bukit Jalil | Luxury Condominium by EXSIM">
+    <meta name="description" content="Freehold luxury condo in Bukit Jalil facing the Recreational Park. Next to Pavilion Bukit Jalil & 600m to Awan Besar LRT. Register for early bird packages.">
+    <meta name="keywords" content="Queenswoodz, Bukit Jalil, Condo Bukit Jalil, EXSIM Project, Pavilion Bukit Jalil, Awan Besar LRT, Luxury Condo KL">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="language" content="English">
+    <link rel="canonical" href="https://queenswoodz-property.netlify.app/">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://queenswoodz-property.netlify.app/">
+    <meta property="og:title" content="The Queenswoodz Bukit Jalil | Luxury Condo">
+    <meta property="og:description" content="Beside Pavilion Bukit Jalil and facing the Park. Discover the new launch by EXSIM.">
+    <meta property="og:image" content="https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-building-scaled.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://queenswoodz-property.netlify.app/">
+    <meta property="twitter:title" content="The Queenswoodz Bukit Jalil">
+    <meta property="twitter:description" content="Luxury living next to Pavilion Bukit Jalil. Freehold, Low Density.">
+    <meta property="twitter:image" content="https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-building-scaled.jpg">
+
+    <!-- JSON-LD Schema for Real Estate -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ApartmentComplex",
+      "name": "The Queenswoodz",
+      "description": "Luxury freehold condominium in Bukit Jalil facing the recreational park and next to Pavilion Mall.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bukit Jalil",
+        "addressLocality": "Kuala Lumpur",
+        "addressRegion": "Wilayah Persekutuan",
+        "postalCode": "57000",
+        "addressCountry": "MY"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "3.0550", 
+        "longitude": "101.6930"
+      },
+      "url": "https://queenswoodz-property.netlify.app/",
+      "telephone": "+60123456789",
+      "priceRange": "RM650,000 - RM1,200,000",
+      "image": "https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-building-scaled.jpg"
+    }
+    </script>
+    
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body { font-family: 'Lato', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        
+        /* Hide scrollbar for tabs */
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Animation Classes */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .delay-100 { transition-delay: 0.1s; }
+        .delay-200 { transition-delay: 0.2s; }
+        .delay-300 { transition-delay: 0.3s; }
+    </style>
+</head>
+<body class="text-gray-800 bg-[#F9F6F2] overflow-x-hidden">
+
+    <!-- SEO Hidden Heading -->
+    <h1 class="sr-only">The Queenswoodz Bukit Jalil Luxury Condominium by EXSIM</h1>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6" aria-label="Main Navigation">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-logo.webp" alt="The Queenswoodz Bukit Jalil Logo" id="nav-logo" class="h-10 md:h-12 w-auto object-contain transition-all duration-300 brightness-0 invert" width="200" height="60">
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8">
+                <button onclick="scrollToSection('overview')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.overview">Overview</button>
+                <button onclick="scrollToSection('facilities')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.facilities">Facilities</button>
+                <button onclick="scrollToSection('video')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.video">Video</button>
+                <button onclick="scrollToSection('vr-tour')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.vr">360° VR</button>
+                <button onclick="scrollToSection('layouts')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.layouts">Layouts</button>
+                <button onclick="scrollToSection('location')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.location">Location</button>
+                <button onclick="scrollToSection('gallery')" class="nav-link text-sm tracking-widest uppercase hover:text-[#C5A065] transition-colors text-white" data-i18n="nav.gallery">Gallery</button>
+                
+                <button onclick="window.open('https://wa.link/fy3zzr', '_blank')" class="bg-[#C5A065] hover:bg-[#B08D55] text-white px-6 py-2 rounded-sm transition-all transform hover:scale-105 uppercase text-xs tracking-widest whitespace-nowrap" data-i18n="nav.enquire" aria-label="Enquire via WhatsApp">
+                    Enquire Now
+                </button>
+
+                <!-- Language Toggle -->
+                <button onclick="toggleLanguage()" class="nav-link flex items-center gap-2 text-sm font-bold tracking-widest uppercase hover:text-[#C5A065] transition-colors border-l pl-6 text-white border-white/30" id="lang-toggle-desktop" aria-label="Switch Language">
+                    <i data-lucide="globe" class="w-4 h-4"></i> <span id="lang-text">中文</span>
+                </button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <div class="lg:hidden flex items-center gap-4">
+                <button onclick="toggleLanguage()" class="nav-link font-bold flex items-center gap-1 text-white transition-colors" aria-label="Switch Language">
+                    <i data-lucide="globe" class="w-5 h-5"></i> <span id="lang-text-mobile">ZH</span>
+                </button>
+                <button onclick="toggleMobileMenu()" class="nav-link text-white transition-colors" aria-label="Open Menu">
+                    <i data-lucide="menu" class="w-7 h-7" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-white shadow-lg py-6 px-6 flex flex-col space-y-4 hidden border-t border-gray-100 max-h-[80vh] overflow-y-auto">
+            <button onclick="scrollToSection('overview')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.overview">Overview</button>
+            <button onclick="scrollToSection('facilities')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.facilities">Facilities</button>
+            <button onclick="scrollToSection('video')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.video">Video</button>
+            <button onclick="scrollToSection('vr-tour')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.vr">360° VR</button>
+            <button onclick="scrollToSection('layouts')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.layouts">Layouts</button>
+            <button onclick="scrollToSection('location')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.location">Location</button>
+            <button onclick="scrollToSection('gallery')" class="text-left text-gray-800 hover:text-[#C5A065] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.gallery">Gallery</button>
+            <button onclick="window.open('https://wa.link/fy3zzr', '_blank')" class="text-left text-[#C5A065] font-bold hover:text-[#B08D55] py-3 border-b border-gray-100 text-lg font-serif" data-i18n="nav.enquire">Enquire Now</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[100svh] min-h-[600px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gray-900">
+            <!-- Eager loading for LCP (Largest Contentful Paint) -->
+            <img src="https://www.kcrenee.com/wp-content/uploads/2025/12/freepik__cinematic-animation-showing-the-entrance-of-a-mode__84792.gif" alt="Cinematic Entrance to Queenswoodz Bukit Jalil" class="absolute inset-0 w-full h-full object-cover opacity-60" loading="eager">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-[#F9F6F2]"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto mt-16 md:mt-20">
+            <p class="text-[#C5A065] text-xs md:text-sm lg:text-base tracking-[0.3em] uppercase mb-6 md:mb-8 fade-up font-bold" data-i18n="hero.location">
+                Bukit Jalil, Kuala Lumpur
+            </p>
+            
+            <div class="flex justify-center mb-8 md:mb-10 fade-up delay-100">
+                <img src="https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-logo.webp" alt="The Queenswoodz Official Logo" class="w-4/5 md:w-full max-w-lg h-auto object-contain drop-shadow-2xl brightness-0 invert" width="512" height="150" loading="eager">
+            </div>
+            
+            <p class="text-white text-base md:text-lg lg:text-xl font-light mb-8 md:mb-12 max-w-3xl mx-auto fade-up delay-200 drop-shadow-lg leading-relaxed px-4" data-i18n="hero.desc">
+                Beside Pavilion Bukit Jalil and facing Bukit Jalil Park, Queenswoodz delivers rare city ease with nature at your doorstep, plus seamless access to Awan Besar LRT just 600m away.
+            </p>
+            
+            <div class="flex justify-center fade-up delay-300">
+                <button onclick="window.open('https://wa.link/fy3zzr', '_blank')" class="bg-[#C5A065] text-white px-6 md:px-10 py-3 md:py-4 rounded-sm hover:bg-[#B08D55] transition-all flex items-center justify-center gap-3 group shadow-lg uppercase tracking-widest text-xs md:text-sm font-bold transform hover:scale-105" aria-label="Get the latest package via WhatsApp">
+                    <span data-i18n="hero.cta">GET THE LATEST PACKAGE</span> <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Overview Section -->
+    <section id="overview" class="py-16 md:py-24 px-6 relative bg-white border-t border-gray-100">
+        <div class="container mx-auto">
+            <!-- Project Details -->
+            <div class="text-center mb-16 md:mb-24">
+                <h2 class="font-serif text-4xl md:text-5xl lg:text-6xl text-[#3A1E1E] mb-3" data-i18n="projectDetails.title">Project Details</h2>
+                <p class="text-gray-500 text-sm md:text-base mb-12" data-i18n="projectDetails.subtitle">Golf View & Bukit Jalil Recreational Park View</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 max-w-5xl mx-auto">
+                    <div class="p-4 text-center fade-up">
+                        <span class="block text-4xl md:text-5xl lg:text-6xl text-[#3A1E1E] font-sans font-normal mb-2">2</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest text-[#3A1E1E] font-bold" data-i18n="projectDetails.towers">Towers</span>
+                    </div>
+                    <div class="p-4 text-center fade-up delay-100">
+                        <span class="block text-3xl md:text-4xl lg:text-6xl text-[#3A1E1E] font-sans font-normal mb-2 whitespace-nowrap">RM650k</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest text-[#3A1E1E] font-bold" data-i18n="projectDetails.startingFrom">Starting From</span>
+                    </div>
+                    <div class="p-4 text-center fade-up delay-200">
+                        <span class="block text-4xl md:text-5xl lg:text-6xl text-[#3A1E1E] font-sans font-normal mb-2">3 – 4</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest text-[#3A1E1E] font-bold" data-i18n="projectDetails.bedrooms">Bedrooms</span>
+                    </div>
+                    <div class="p-4 text-center fade-up delay-300">
+                        <span class="block text-3xl md:text-4xl lg:text-6xl text-[#3A1E1E] font-sans font-normal mb-2">Dualkey</span>
+                        <span class="text-xs md:text-sm uppercase tracking-widest text-[#3A1E1E] font-bold" data-i18n="projectDetails.layouts">Layouts</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                <div class="relative fade-up">
+                    <div class="absolute -top-10 -left-10 w-16 h-16 md:w-24 md:h-24 border-l-2 border-t-2 border-[#C5A065] hidden md:block"></div>
+                    <!-- Fixed: Use h-auto and object-contain to show full building -->
+                    <img src="https://www.kcrenee.com/wp-content/uploads/2025/12/queenswoodz-building-scaled.jpg" alt="Queenswoodz Building Facade in Bukit Jalil" class="w-full h-auto object-contain shadow-2xl rounded-sm" loading="lazy" width="800" height="600">
+                    <div class="absolute -bottom-10 -right-10 w-16 h-16 md:w-24 md:h-24 border-r-2 border-b-2 border-[#C5A065] hidden md:block"></div>
+                </div>
+                
+                <div class="space-y-6 md:space-y-8 fade-up delay-100">
+                    <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl text-[#2C2C2C]">
+                        <span data-i18n="overview.title">Prime Location,</span> <br/>
+                        <span class="text-[#C5A065] italic" data-i18n="overview.titleSuffix">Unmatched Connectivity</span>
+                    </h2>
+                    <div class="w-20 h-1 bg-[#C5A065]"></div>
+                    <p class="text-gray-600 leading-relaxed text-base md:text-lg" data-i18n="overview.desc">
+                        Set in the heart of Bukit Jalil, Queenswoodz by EXSIM offers exceptional convenience with quick access to major destinations across the Klang Valley. With six key highways and a robust public transport network nearby, every part of the city is effortlessly within reach.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-16 md:py-24 px-6 bg-[#F9F6F2]">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold" data-i18n="facilities.badge">Lifestyle</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mt-3 text-[#2C2C2C]" data-i18n="facilities.title">Curated Facilities</h2>
+                <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-sm md:text-base" data-i18n="facilities.desc">Designed for wellness, leisure, and exclusive living across three distinct levels.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Level G -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border-l-4 border-[#C5A065] hover:shadow-md transition-shadow fade-up">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="car" class="text-[#C5A065] w-6 h-6"></i>
+                        <h3 class="font-serif text-xl md:text-2xl text-[#2C2C2C]" data-i18n="facilities.levelG.title">Level G</h3>
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-gray-400 mb-4" data-i18n="facilities.levelG.subtitle">Arrival & Welcome</p>
+                    <ul class="space-y-3 text-gray-600 text-sm md:text-base" id="fac-levelG-list">
+                        <!-- Populated by JS -->
+                    </ul>
+                </div>
+
+                <!-- Podium Level 8 -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border-l-4 border-[#C5A065] hover:shadow-md transition-shadow fade-up delay-100">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="waves" class="text-[#C5A065] w-6 h-6"></i>
+                        <h3 class="font-serif text-xl md:text-2xl text-[#2C2C2C]" data-i18n="facilities.level8.title">Podium Level 8</h3>
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-gray-400 mb-4" data-i18n="facilities.level8.subtitle">Wellness & Recreation</p>
+                    <ul class="grid grid-cols-1 gap-2 text-gray-600 text-sm md:text-base" id="fac-level8-list">
+                        <!-- Populated by JS -->
+                    </ul>
+                </div>
+
+                <!-- Sky Facilities -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border-l-4 border-[#C5A065] hover:shadow-md transition-shadow fade-up delay-200">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="sun" class="text-[#C5A065] w-6 h-6"></i>
+                        <h3 class="font-serif text-xl md:text-2xl text-[#2C2C2C]" data-i18n="facilities.sky.title">Sky Facilities</h3>
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-gray-400 mb-4" data-i18n="facilities.sky.subtitle">Level 50 & 51</p>
+                    <ul class="space-y-3 text-gray-600 text-sm md:text-base" id="fac-sky-list">
+                        <!-- Populated by JS -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="py-16 md:py-24 px-6 bg-[#2C2C2C] text-center text-white relative">
+        <div class="container mx-auto max-w-5xl relative z-10">
+            <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold block mb-3" data-i18n="video.badge">Visual Tour</span>
+            <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mb-8 md:mb-12" data-i18n="video.title">Experience The Queenswoodz</h2>
+            
+            <div class="relative w-full pb-[56.25%] rounded-sm overflow-hidden shadow-2xl border border-gray-700 bg-black">
+                <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/9LjvyxZFk8g?rel=0" title="The Queenswoodz Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+            </div>
+        </div>
+        <!-- Grid pattern overlay -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+    </section>
+
+    <!-- VR Tour Section -->
+    <section id="vr-tour" class="py-16 md:py-24 px-6 bg-[#F9F6F2] text-center relative border-t border-gray-200">
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold block mb-3" data-i18n="vr.badge">Interactive Experience</span>
+            <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mb-8 md:mb-12 text-[#2C2C2C]" data-i18n="vr.title">360° Virtual Tour</h2>
+            
+            <div class="relative w-full h-[400px] md:h-[600px] rounded-sm overflow-hidden shadow-2xl border border-[#E5DCCF] bg-white group">
+                <div class="absolute inset-0 flex items-center justify-center bg-gray-100 -z-10">
+                    <span class="text-gray-400 uppercase tracking-widest text-sm" data-i18n="vr.loading">Loading 360° View...</span>
+                </div>
+                <iframe class="absolute top-0 left-0 w-full h-full" src="https://360vr.my/exsim/queenswoodz/" title="The Queenswoodz 360 VR Tour" frameborder="0" allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="mt-6 flex items-center justify-center gap-2 text-gray-500 text-xs md:text-sm uppercase tracking-wide">
+                <i data-lucide="monitor-play" class="w-4 h-4"></i>
+                <span data-i18n="vr.hint">Drag to explore the surroundings and show units</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layouts Section -->
+    <section id="layouts" class="py-16 md:py-24 px-6 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12 md:mb-16">
+                <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold" data-i18n="layouts.badge">The Collections</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mt-3 text-[#2C2C2C]" data-i18n="layouts.title">Curated Living Spaces</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-8 md:gap-12">
+                <!-- Sidebar Tabs -->
+                <div class="lg:w-1/4 flex lg:flex-col overflow-x-auto lg:overflow-visible gap-4 pb-4 lg:pb-0 border-b lg:border-b-0 lg:border-r border-gray-200 scrollbar-hide" id="layout-tabs">
+                    <!-- Tabs generated by JS -->
+                </div>
+
+                <!-- Content Area -->
+                <div class="lg:w-3/4 bg-white p-6 md:p-12 shadow-xl rounded-sm relative overflow-hidden group border border-gray-100">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-[#F9F6F2] rounded-full -mr-32 -mt-32 transition-transform duration-700 group-hover:scale-150"></div>
+                    
+                    <div class="relative z-10 grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                        <div class="space-y-4 md:space-y-6">
+                            <div class="inline-block px-4 py-1 bg-[#F5F0EB] text-[#8B6E4A] rounded-full text-xs font-bold tracking-widest uppercase mb-2" id="layout-size">
+                                807 SQ.FT.
+                            </div>
+                            <h3 class="font-serif text-3xl md:text-4xl text-[#2C2C2C]" id="layout-rooms">2 Bedrooms + 2 Bathrooms</h3>
+                            <p class="text-gray-600 text-base md:text-lg leading-relaxed" id="layout-desc">Description here...</p>
+                            
+                            <ul class="space-y-3 pt-4" id="layout-features">
+                                <!-- Features generated by JS -->
+                            </ul>
+
+                            <button class="mt-6 md:mt-8 text-[#C5A065] font-bold uppercase tracking-widest text-xs md:text-sm flex items-center gap-2 hover:gap-4 transition-all">
+                                <span data-i18n="layouts.download">Download Floor Plan</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+
+                        <!-- Floor Plan Image Area -->
+                        <div class="bg-[#F9F6F2] h-auto min-h-[250px] md:h-[450px] flex items-center justify-center border border-[#E5DCCF] p-2 md:p-6 rounded-sm relative overflow-hidden">
+                            <img id="layout-image" src="" alt="Queenswoodz Floor Plan Type A" class="w-full h-full object-contain animate-fade-in mix-blend-multiply transition-opacity duration-300" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-16 md:py-24 px-6 relative bg-white">
+        <!-- Subtle Grid Background -->
+        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: linear-gradient(to right, #E5DCCF 1px, transparent 1px), linear-gradient(to bottom, #E5DCCF 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+        <div class="container mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-start mb-16">
+                <div>
+                    <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold" data-i18n="location.badge">Connectivity</span>
+                    <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mt-3 mb-6 text-[#2C2C2C]" data-i18n="location.title">The Luxury of Convenience</h2>
+                    <p class="text-gray-600 mb-8 text-base md:text-lg" data-i18n="location.desc">
+                        Nestled in the prestigious enclave of Bukit Jalil, The Queenswoodz offers seamless connectivity to education, recreation, and luxury retail.
+                    </p>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-500 mb-6">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="train" class="text-blue-500 w-5 h-5"></i>
+                            <h4 class="font-serif text-xl text-[#2C2C2C]" data-i18n="location.connectivity.title">Connectivity</h4>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 text-sm md:text-base" id="loc-connectivity">
+                            <!-- JS populated -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Fixed: Ensure full map is shown without crop -->
+                <div class="h-auto w-full bg-gray-100 rounded-xl overflow-hidden relative shadow-lg group">
+                    <img src="https://www.kcrenee.com/wp-content/uploads/2025/12/Exsim-Queenswoodz-Bukit-Jalil-Exsim-Location.avif" alt="The Queenswoodz Location Map - Bukit Jalil" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Shopping & Medical Lists -->
+            <div class="grid md:grid-cols-2 gap-8">
+               <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border-l-4 border-pink-500 hover:shadow-md transition-shadow">
+                   <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="shopping-bag" class="text-pink-500 w-6 h-6"></i>
+                        <h3 class="font-serif text-2xl text-[#2C2C2C]" data-i18n="location.shopping.title">Shopping</h3>
+                   </div>
+                   <div class="space-y-4" id="loc-shopping">
+                       <!-- JS populated -->
+                   </div>
+               </div>
+
+               <div class="bg-white p-6 md:p-8 rounded-xl shadow-sm border-l-4 border-emerald-500 hover:shadow-md transition-shadow">
+                   <div class="flex items-center gap-3 mb-6">
+                        <i data-lucide="stethoscope" class="text-emerald-500 w-6 h-6"></i>
+                        <h3 class="font-serif text-2xl text-[#2C2C2C]" data-i18n="location.medical.title">Medical Center</h3>
+                   </div>
+                   <div class="space-y-4" id="loc-medical">
+                       <!-- JS populated -->
+                   </div>
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 px-6 bg-[#2C2C2C] text-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-[#C5A065] uppercase tracking-widest text-xs md:text-sm font-bold" data-i18n="gallery.badge">Visuals</span>
+                <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl mt-3 text-white" data-i18n="gallery.title">Gallery</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto" data-i18n="gallery.desc">A glimpse into the serene and luxurious lifestyle at The Queenswoodz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" id="gallery-grid">
+                <!-- Gallery items populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-16 md:py-24 px-6 bg-[#F9F6F2] text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="font-serif text-3xl md:text-4xl lg:text-6xl text-[#2C2C2C] mb-6" data-i18n="contact.title">Own a Piece of Legacy</h2>
+            <p class="text-gray-600 text-base md:text-lg mb-10" data-i18n="contact.desc">
+                Register your interest today for priority access to the latest layouts and early bird packages.
+            </p>
+
+            <button onclick="window.open('https://wa.link/fy3zzr', '_blank')" class="bg-[#C5A065] text-white px-10 py-4 rounded-sm hover:bg-[#B08D55] transition-all flex items-center justify-center gap-3 group shadow-lg uppercase tracking-widest text-sm font-bold transform hover:scale-105 mx-auto" aria-label="Register Interest via WhatsApp">
+                <span data-i18n="contact.btn">Register Interest</span> <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Icon -->
+    <a href="https://wa.link/fy3zzr" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-3 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 flex items-center justify-center" aria-label="Contact on WhatsApp">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 hidden flex items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-[#C5A065] transition-colors z-50 p-2 bg-black/20 rounded-full" aria-label="Close Gallery">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+        <button onclick="prevImage(event)" class="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-[#C5A065] transition-colors p-4 z-50" aria-label="Previous Image">
+            <i data-lucide="chevron-left" class="w-12 h-12"></i>
+        </button>
+        <button onclick="nextImage(event)" class="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-[#C5A065] transition-colors p-4 z-50" aria-label="Next Image">
+            <i data-lucide="chevron-right" class="w-12 h-12"></i>
+        </button>
+        <div class="max-w-7xl w-full h-[85vh] relative flex flex-col items-center justify-center">
+            <img id="lightbox-img" src="" alt="Queenswoodz Gallery Image" class="max-w-full max-h-full object-contain shadow-2xl rounded-sm select-none">
+            <div class="text-center mt-6">
+                <span id="lightbox-caption" class="block text-white font-serif text-xl md:text-2xl tracking-widest mb-2"></span>
+                <p id="lightbox-counter" class="text-gray-400 text-sm uppercase tracking-wide"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Data & Translations
+        const translations = {
+            en: {
+                nav: { overview: "Overview", facilities: "Facilities", video: "Video", vr: "360° VR", layouts: "Layouts", location: "Location", gallery: "Gallery", enquire: "Enquire Now" },
+                hero: { location: "Bukit Jalil, Kuala Lumpur", desc: "Beside Pavilion Bukit Jalil and facing Bukit Jalil Park, Queenswoodz delivers rare city ease with nature at your doorstep, plus seamless access to Awan Besar LRT just 600m away.", cta: "GET THE LATEST PACKAGE" },
+                projectDetails: { title: "Project Details", subtitle: "Golf View & Bukit Jalil Recreational Park View", towers: "Towers", startingFrom: "Starting From", bedrooms: "Bedrooms", layouts: "Layouts", dualkey: "Dualkey" },
+                overview: { title: "Prime Location,", titleSuffix: "Unmatched Connectivity", desc: "Set in the heart of Bukit Jalil, Queenswoodz by EXSIM offers exceptional convenience with quick access to major destinations across the Klang Valley. With six key highways and a robust public transport network nearby, every part of the city is effortlessly within reach." },
+                facilities: { 
+                    badge: "Lifestyle", title: "Curated Facilities", desc: "Designed for wellness, leisure, and exclusive living across three distinct levels.",
+                    levelG: { title: "Level G", subtitle: "Arrival & Welcome", items: ["Drop Off Area", "Grand Lobby Lounge"] },
+                    level8: { title: "Podium Level 8", subtitle: "Wellness & Recreation", items: ["Gymnasium", "Swimming Pool & Kids Pool", "Landscape Area", "Reading Room & Lounge", "Multipurpose Hall", "Garden Lobby", "Hoop Court"] },
+                    sky: { title: "Sky Facilities", subtitle: "Level 50 & 51", items: ["Sky Lounge", "Sky Garden"] }
+                },
+                video: { badge: "Visual Tour", title: "Experience The Queenswoodz" },
+                vr: { badge: "Interactive Experience", title: "360° Virtual Tour", hint: "Drag to explore the surroundings and show units", loading: "Loading 360° View..." },
+                layouts: { 
+                    badge: "The Collections", title: "Curated Living Spaces", download: "Download Floor Plan",
+                    types: {
+                        'Type A': { desc: 'Perfect for young couples or professionals. A compact yet luxurious space designed for efficiency.', features: ['Balcony Options', 'Open Plan Dining', 'Study Area'] },
+                        'Type B': { desc: 'Balanced living for growing families. Spacious living areas with distinct private zones.', features: ['Spacious Living Hall', 'Master Ensuite', 'Dedicated Yard'] },
+                        'Type C': { desc: 'The entertainer’s choice. Generous spaces that blend grandeur with practicality.', features: ['Dual Balcony Views', 'Utility/Maid Room', 'Large Kitchen'] },
+                        'Type D': { desc: 'The ultimate in flexibility. Features a dual-key concept for multi-generational living or investment.', features: ['Dual Key Entrance', 'Studio Suite Included', 'Premium Privacy'] }
+                    }
+                },
+                location: { 
+                    badge: "Connectivity", title: "The Luxury of Convenience", desc: "Nestled in the prestigious enclave of Bukit Jalil, The Queenswoodz offers seamless connectivity to education, recreation, and luxury retail.",
+                    connectivity: { title: "Connectivity", items: ["KESAS Highway", "Lebuhraya NPE: Kuchai Link", "Maju Expressway (MEX)"] },
+                    shopping: { title: "Shopping", items: [{ name: "Aurora Place Bukit Jalil", dist: "1.0 KM" }, { name: "Pavilion Bukit Jalil", dist: "2.8 KM" }, { name: "The Food Merchant", dist: "3.4 KM" }] },
+                    medical: { title: "Medical Center", items: [{ name: "KMI Taman Desa Medical Centre", dist: "6.3 KM" }, { name: "Assunta Hospital", dist: "7.7 KM" }, { name: "Sunway Medical Centre", dist: "8.7 KM" }] }
+                },
+                gallery: { 
+                    badge: "Visuals", title: "Gallery", desc: "A glimpse into the serene and luxurious lifestyle at The Queenswoodz.",
+                    captions: { facade: "Facade & Walkway", leisurePool: "Leisure Pool", poolDeck: "Pool Deck", wadingPool: "Wading Pool", bbq: "Rooftop BBQ", wellness: "Wellness Garden", reflexology: "Reflexology Garden", hoop: "Hoop Court" }
+                },
+                contact: { title: "Own a Piece of Legacy", desc: "Register your interest today for priority access to the latest layouts and early bird packages.", btn: "Register Interest" }
+            },
+            zh: {
+                nav: { overview: "项目概况", facilities: "配套设施", video: "视频", vr: "360° 全景", layouts: "户型图", location: "地理位置", gallery: "图库", enquire: "立即咨询" },
+                hero: { location: "吉隆坡武吉加里尔 (Bukit Jalil)", desc: "毗邻 Pavilion Bukit Jalil，面向 Bukit Jalil 公园，Queenswoodz 提供难得的城市便利与自然景观，距离 Awan Besar 轻轨站仅 600 米，交通无缝连接。", cta: "获取最新配套" },
+                projectDetails: { title: "项目详情", subtitle: "高尔夫球场与武吉加里尔休闲公园景观", towers: "栋楼塔", startingFrom: "售价起", bedrooms: "卧室", layouts: "户型", dualkey: "双钥匙" },
+                overview: { title: "黄金地段,", titleSuffix: "无与伦比的连通性", desc: "Queenswoodz 位于武吉加里尔中心地带，由 EXSIM 开发，交通便利，可快速抵达巴生谷各主要目的地。附近有六条主要高速公路和完善的公共交通网络，城市各处触手可及。" },
+                facilities: { 
+                    badge: "生活方式", title: "精心策划的设施", desc: "专为健康、休闲和独特生活而设计，分布于三个不同楼层。",
+                    levelG: { title: "G 层", subtitle: "抵达与迎宾", items: ["落客区", "大堂休息室"] },
+                    level8: { title: "8 楼平台", subtitle: "健康与娱乐", items: ["健身房", "游泳池 & 儿童池", "景观区", "阅读室 & 休息室", "多功能厅", "花园大堂", "篮球场"] },
+                    sky: { title: "空中设施", subtitle: "50 & 51 楼", items: ["空中休息室", "空中花园"] }
+                },
+                video: { badge: "视觉之旅", title: "体验 Queenswoodz" },
+                vr: { badge: "互动体验", title: "360° 虚拟导览", hint: "拖动以探索周围环境和展示单位", loading: "加载 360° 全景..." },
+                layouts: { 
+                    badge: "珍藏系列", title: "精选居住空间", download: "下载户型图",
+                    types: {
+                        'Type A': { desc: '非常适合年轻夫妇或专业人士。紧凑而豪华的空间，专为效率而设计。', features: ['可选阳台', '开放式用餐区', '书房区域'] },
+                        'Type B': { desc: '成长中家庭的平衡生活。宽敞的生活区，拥有独特的私人区域。', features: ['宽敞客厅', '主卧套房', '专用庭院'] },
+                        'Type C': { desc: '娱乐达人的首选。融合宏伟与实用的宽敞空间。', features: ['双阳台景观', '家务/佣人房', '宽敞厨房'] },
+                        'Type D': { desc: '极致的灵活性。具有双钥匙概念，适合多代同堂或投资。', features: ['双钥匙入口', '包含独立套房', '尊享隐私'] }
+                    }
+                },
+                location: { 
+                    badge: "连通性", title: "便利的奢华", desc: "坐落在武吉加里尔尊贵的飞地，The Queenswoodz 提供无缝连接教育、娱乐和奢侈品零售的便利。",
+                    connectivity: { title: "连通性", items: ["KESAS 高速公路", "NPE 大道: Kuchai Link", "Maju 高速公路 (MEX)"] },
+                    shopping: { title: "购物", items: [{ name: "Aurora Place Bukit Jalil", dist: "1.0 KM" }, { name: "Pavilion Bukit Jalil", dist: "2.8 KM" }, { name: "The Food Merchant", dist: "3.4 KM" }] },
+                    medical: { title: "医疗中心", items: [{ name: "KMI Taman Desa Medical Centre", dist: "6.3 KM" }, { name: "Assunta Hospital", dist: "7.7 KM" }, { name: "Sunway Medical Centre", dist: "8.7 KM" }] }
+                },
+                gallery: { 
+                    badge: "视觉展示", title: "图库", desc: "一窥 The Queenswoodz 的宁静与奢华生活方式。",
+                    captions: { facade: "外观与走道", leisurePool: "休闲泳池", poolDeck: "泳池甲板", wadingPool: "浅水池", bbq: "屋顶烧烤区", wellness: "健康花园", reflexology: "足底按摩花园", hoop: "篮球场" }
+                },
+                contact: { title: "拥有一份传承", desc: "立即注册您的意向，优先获得最新户型和早鸟配套。", btn: "注册意向" }
+            }
+        };
+
+        const galleryImages = [
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/3.-Facade-with-Covered-Walkway-scaled.jpg", titleKey: "facade" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/7.-Leisure-Pool-scaled.jpg", titleKey: "leisurePool" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/8.-Pool-Deck-scaled.jpg", titleKey: "poolDeck" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/10.-WadingPool-scaled.jpg", titleKey: "wadingPool" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/9.-RoofTopBBQ-scaled.jpg", titleKey: "bbq" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/11.-Wellness-Garden-scaled.jpg", titleKey: "wellness" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/6.-Lawn-Reflexology-Garden-scaled.jpg", titleKey: "reflexology" },
+            { src: "https://www.kcrenee.com/wp-content/uploads/2025/12/5.-Hoop-Court-scaled.jpg", titleKey: "hoop" },
+        ];
+
+        let currentLang = 'en';
+        let currentLayoutKey = 'Type A';
+        let currentLightboxIndex = 0;
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            updateContent();
+            renderLayout(currentLayoutKey);
+            renderGallery();
+            setupIntersectionObserver();
+        });
+
+        // Navigation Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            const logo = document.getElementById('nav-logo');
+            const links = document.querySelectorAll('.nav-link');
+            const menuIcon = document.getElementById('menu-icon');
+            const langToggleDesktop = document.getElementById('lang-toggle-desktop');
+
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white', 'shadow-md', 'py-4');
+                nav.classList.remove('bg-transparent', 'py-6');
+                logo.classList.remove('brightness-0', 'invert');
+                links.forEach(l => {
+                    l.classList.remove('text-white', 'border-white/30');
+                    l.classList.add('text-gray-800', 'border-gray-300');
+                });
+                menuIcon.classList.remove('text-white');
+                menuIcon.classList.add('text-[#C5A065]');
+            } else {
+                nav.classList.remove('bg-white', 'shadow-md', 'py-4');
+                nav.classList.add('bg-transparent', 'py-6');
+                logo.classList.add('brightness-0', 'invert');
+                links.forEach(l => {
+                    l.classList.add('text-white', 'border-white/30');
+                    l.classList.remove('text-gray-800', 'border-gray-300');
+                });
+                menuIcon.classList.add('text-white');
+                menuIcon.classList.remove('text-[#C5A065]');
+            }
+        });
+
+        // Menu & Navigation
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('mobile-menu').classList.add('hidden');
+        }
+
+        // Language Logic
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'zh' : 'en';
+            updateContent();
+            document.getElementById('mobile-menu').classList.add('hidden');
+        }
+
+        function updateContent() {
+            const t = translations[currentLang];
+            
+            // Simple text updates
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                const val = key.split('.').reduce((o, i) => o[i], t);
+                if (val) el.innerText = val;
+            });
+
+            // Update specific dynamic lists
+            updateList('fac-levelG-list', t.facilities.levelG.items);
+            updateList('fac-level8-list', t.facilities.level8.items);
+            updateList('fac-sky-list', t.facilities.sky.items);
+            updateList('loc-connectivity', t.location.connectivity.items);
+            
+            updateComplexList('loc-shopping', t.location.shopping.items);
+            updateComplexList('loc-medical', t.location.medical.items);
+
+            // Update Layout & Gallery Text
+            renderLayout(currentLayoutKey);
+            renderGallery(); // Update captions
+
+            document.getElementById('lang-text').innerText = currentLang === 'en' ? '中文' : 'EN';
+            document.getElementById('lang-text-mobile').innerText = currentLang === 'en' ? 'ZH' : 'EN';
+        }
+
+        function updateList(id, items) {
+            const list = document.getElementById(id);
+            list.innerHTML = items.map(item => `
+                <li class="flex items-start gap-2">
+                    <span class="mt-1.5 w-1.5 h-1.5 bg-[#C5A065] rounded-full flex-shrink-0"></span>
+                    ${item}
+                </li>
+            `).join('');
+        }
+
+        function updateComplexList(id, items) {
+            const list = document.getElementById(id);
+            list.innerHTML = items.map(item => `
+                <div class="flex justify-between border-b border-gray-50 pb-2">
+                    <span class="text-gray-600 text-sm md:text-base">${item.name}</span>
+                    <span class="text-xs font-bold text-gray-400 bg-gray-100 px-2 py-1 rounded whitespace-nowrap">${item.dist}</span>
+                </div>
+            `).join('');
+        }
+
+        // Layouts Logic
+        function renderLayout(type) {
+            currentLayoutKey = type;
+            const t = translations[currentLang];
+            const baseData = {
+                'Type A': { size: '807 SQ.FT.', rooms: '2 Bedrooms + 2 Bathrooms', image: 'https://www.kcrenee.com/wp-content/uploads/2025/12/imgi_11_The-Queenswoodz-Bukit-Jalil-Exsim-Type-A.png' },
+                'Type B': { size: '936 SQ.FT.', rooms: '3 Bedrooms + 2 Bathrooms', image: 'https://www.kcrenee.com/wp-content/uploads/2025/12/imgi_12_The-Queenswoodz-Bukit-Jalil-Exsim-Type-B.png' },
+                'Type C': { size: '1,206 SQ.FT.', rooms: '3+1 Bedrooms + 3 Bathrooms', image: 'https://www.kcrenee.com/wp-content/uploads/2025/12/imgi_13_The-Queenswoodz-Bukit-Jalil-Exsim-Type-C.png' },
+                'Type D': { size: '1,410 SQ.FT.', rooms: '4 Bedrooms / Dual Key', image: 'https://www.kcrenee.com/wp-content/uploads/2025/12/imgi_14_The-Queenswoodz-Bukit-Jalil-Exsim-Type-D.png' }
+            };
+            
+            const layoutData = { ...baseData[type], ...t.layouts.types[type] };
+
+            // Render Tabs
+            const tabsContainer = document.getElementById('layout-tabs');
+            tabsContainer.innerHTML = Object.keys(baseData).map(key => `
+                <button onclick="renderLayout('${key}')" 
+                    class="text-left px-6 py-4 transition-all duration-300 border-l-4 min-w-[150px] lg:min-w-0 flex-shrink-0 ${key === type ? 'border-[#C5A065] bg-white shadow-sm' : 'border-transparent text-gray-400 hover:text-[#C5A065]'}">
+                    <span class="block text-xl md:text-2xl font-serif">${key}</span>
+                    <span class="text-xs uppercase tracking-wider">${baseData[key].size}</span>
+                </button>
+            `).join('');
+
+            // Render Content
+            document.getElementById('layout-size').innerText = layoutData.size;
+            document.getElementById('layout-rooms').innerText = layoutData.rooms; 
+            document.getElementById('layout-desc').innerText = layoutData.desc;
+            document.getElementById('layout-image').src = layoutData.image;
+            document.getElementById('layout-image').alt = `Queenswoodz Floor Plan ${type}`;
+            
+            document.getElementById('layout-features').innerHTML = layoutData.features.map(f => `
+                <li class="flex items-center gap-3 text-gray-700 text-sm md:text-base">
+                    <div class="w-1.5 h-1.5 bg-[#C5A065] rounded-full"></div> ${f}
+                </li>
+            `).join('');
+        }
+
+        // Gallery Logic
+        function renderGallery() {
+            const t = translations[currentLang];
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = galleryImages.map((img, idx) => `
+                <div onclick="openLightbox(${idx})" class="relative group overflow-hidden rounded-sm h-64 md:h-72 cursor-pointer shadow-lg">
+                    <img src="${img.src}" alt="${t.gallery.captions[img.titleKey]}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="text-white font-serif text-xl border-b border-[#C5A065] pb-1 text-center px-4">${t.gallery.captions[img.titleKey]}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            document.getElementById('lightbox').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+            document.body.style.overflow = 'unset';
+        }
+
+        function nextImage(e) {
+            if(e) e.stopPropagation();
+            currentLightboxIndex = (currentLightboxIndex + 1) % galleryImages.length;
+            updateLightboxContent();
+        }
+
+        function prevImage(e) {
+            if(e) e.stopPropagation();
+            currentLightboxIndex = (currentLightboxIndex - 1 + galleryImages.length) % galleryImages.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const t = translations[currentLang];
+            const img = galleryImages[currentLightboxIndex];
+            document.getElementById('lightbox-img').src = img.src;
+            document.getElementById('lightbox-img').alt = t.gallery.captions[img.titleKey];
+            document.getElementById('lightbox-caption').innerText = t.gallery.captions[img.titleKey];
+            document.getElementById('lightbox-counter').innerText = `${currentLightboxIndex + 1} / ${galleryImages.length}`;
+        }
+
+        // Keyboard support
+        document.addEventListener('keydown', (e) => {
+            if (document.getElementById('lightbox').classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') nextImage();
+            if (e.key === 'ArrowLeft') prevImage();
+        });
+
+        // Intersection Observer for Animations
+        function setupIntersectionObserver() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+</html>
